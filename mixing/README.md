@@ -16,3 +16,5 @@
 - [Creative effects](creative-effects/README.md)
 
 [Master catalog](../sources/master_sources.json). These are initial teaching notes; individual source research remains incomplete.
+
+- [Recovered research synthesis](research-synthesis.md)

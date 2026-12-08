@@ -55,5 +55,24 @@
     "date_verified": "2026-12-07",
     "verification": "Search result metadata and excerpt retrieved; full text/video not reviewed",
     "license": "Not audited; link only"
+  },
+  {
+    "id": "AE-055",
+    "category": "video-tutorials",
+    "title": "Beginner Mixing Tutorial for Perfect Reverb by Seed to Stage",
+    "author": "Seed to Stage (instructor)",
+    "organization": "Ableton",
+    "url": "https://www.ableton.com/en/blog/reverb-beginner-mixing-video-tutorial/",
+    "resource_type": "Video lesson",
+    "access": "Unknown — not verified",
+    "skill_level": "Not classified",
+    "subtopics": "reverb; frequency-masking",
+    "summary": "Demonstrates pre-delay for foreground definition and EQ on reverb sends to reduce interference. Supports stock aux-return experiments.",
+    "practical_value": "Demonstrates pre-delay for foreground definition and EQ on reverb sends to reduce interference. Supports stock aux-return experiments.",
+    "credibility": "Source identified in recovered Deep Research report; see review-depth flag",
+    "publication_date": "Unknown — not verified",
+    "date_verified": "2026-12-07",
+    "verification": "Report synthesis; video not independently watched; recovered from completed report, not newly fetched",
+    "license": "Unknown — not verified; reference only"
   }
 ]

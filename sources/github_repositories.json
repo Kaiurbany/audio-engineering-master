@@ -20,5 +20,16 @@
     "dependencies": "Not audited",
     "limitations": "Dataset access and redistribution rights not audited",
     "date_verified": "2026-12-07 (prior search listing only)"
+  },
+  {
+    "name": "HayesPlugins",
+    "url": "https://github.com/Emmet-Hayes/HayesPlugins",
+    "description": "Implementation reference for EQ, compression, distortion, pitch shifting, delay and algorithmic/convolution reverb; not peer-reviewed guidance.",
+    "capabilities": "equalization; compression; saturation; delay; reverb; creative-effects",
+    "license": "Unknown — not verified",
+    "integration_method": "External reference only",
+    "dependencies": "Not audited",
+    "limitations": "Implementation and runtime not reviewed; not peer-reviewed evidence",
+    "date_verified": "2026-12-07 (recovered report description only)"
   }
 ]
