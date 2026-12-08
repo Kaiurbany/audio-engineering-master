@@ -36,5 +36,24 @@
     "date_verified": "2026-12-07",
     "verification": "Prior web search result retrieved; full content and availability not independently audited",
     "license": "Not checked; link and original notes only"
+  },
+  {
+    "id": "AE-046",
+    "category": "video-tutorials",
+    "title": "EQ: Linear Phase vs Minimum Phase",
+    "author": "Dan Worrall",
+    "organization": "FabFilter",
+    "url": "https://www.youtube.com/watch?v=efKabAQQsPQ",
+    "resource_type": "Video",
+    "access": "Not audited",
+    "skill_level": "Not classified",
+    "subtopics": "EQ; phase",
+    "summary": "Demonstrates audible differences between filter phase modes.",
+    "practical_value": "Demonstrates audible differences between filter phase modes.",
+    "credibility": "Publisher or primary provider search listing",
+    "publication_date": "Not checked",
+    "date_verified": "2026-12-07",
+    "verification": "Search result metadata and excerpt retrieved; full text/video not reviewed",
+    "license": "Not audited; link only"
   }
 ]

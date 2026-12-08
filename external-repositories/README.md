@@ -1,5 +1,6 @@
-# external-repositories
+# External repositories
 
-Recovered source index (see catalog for verification limitations):
+- [Phantom](https://github.com/fadelabs/phantom): documented external integration; [guide](../audio-analysis/phantom.md).
+- [MoisesDB](https://github.com/moises-ai/moises-db): dataset reference; license and dependencies not audited.
 
-- [AE-031: MoisesDB](https://github.com/moises-ai/moises-db) — Dataset access and tooling; verify data rights separately.
+[Structured registry](../sources/github_repositories.json). No third-party code or datasets copied.

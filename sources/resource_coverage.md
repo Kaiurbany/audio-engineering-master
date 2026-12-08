@@ -1,3 +1,8 @@
-# Research coverage
+# Coverage — 2026-12-07
 
-34 catalog entries: 33 recovered from the initial research catalog (search-result verification only) plus Phantom (upstream README inspected). No independently tested software or newly verified full-text articles in this import. Some entries are discovery indexes rather than individual lessons. Zero duplicate exact URLs in this batch. Broken links not systematically tested. Two external repositories referenced; no code imported. No academic papers indexed. The 200-resource Deep Research report is not available in this conversation and has not been imported. All fourteen mixing topics need deeper individual source research. Other categories remain incomplete.
+- 46 catalog entries; 33 recovered initial search listings, one inspected Phantom README, 12 new search-result listings/excerpts. No claim of 46 fully reviewed individual resources; some are catalogs.
+- 14 original introductory mixing lessons and one Phantom guide. All requested mixing topics have introductory coverage; deeper individual sourcing, independent review, advanced applications and instrument-specific expansion are incomplete.
+- Two research papers indexed from publisher metadata; no full text reviewed.
+- Two external repositories referenced; zero code imports or runtime tests.
+- Exact URL duplicates: 0. Broken links not systematically audited.
+- Remaining: retrieve missing Deep Research report (200-resource target), verify authors, dates, licensing and direct links, expand ear training, instruments, genres, mastering, DAWs, production, recording and troubleshooting. No paid content copied.
