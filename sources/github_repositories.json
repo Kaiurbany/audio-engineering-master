@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Phantom",
+    "url": "https://github.com/fadelabs/phantom",
+    "description": "Local CLI, Python and MCP analysis with optional processing.",
+    "capabilities": "Audio analysis; masking; phase; loudness",
+    "license": "AGPL-3.0 per upstream README",
+    "integration_method": "Documented external reference; no source copied",
+    "dependencies": "Python 3.11–3.13, Essentia; optional Pedalboard, Matchering, Demucs",
+    "limitations": "macOS/Linux; no Windows support; heuristic flags; no verified Pro Tools bridge",
+    "date_verified": "2026-12-07"
+  },
+  {
+    "name": "MoisesDB",
+    "url": "https://github.com/moises-ai/moises-db",
+    "description": "Dataset access and tooling; verify data rights separately.",
+    "capabilities": "Source separation dataset",
+    "license": "Not audited",
+    "integration_method": "External reference only",
+    "dependencies": "Not audited",
+    "limitations": "Dataset access and redistribution rights not audited",
+    "date_verified": "2026-12-07 (prior search listing only)"
+  }
+]

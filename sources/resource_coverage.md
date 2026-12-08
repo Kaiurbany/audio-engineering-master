@@ -1,3 +1,3 @@
-# Coverage
+# Research coverage
 
-Repository scaffold established. Initial catalog import and instructional notes are pending. The separate 200-resource Deep Research report has not been recovered.
+34 catalog entries: 33 recovered from the initial research catalog (search-result verification only) plus Phantom (upstream README inspected). No independently tested software or newly verified full-text articles in this import. Some entries are discovery indexes rather than individual lessons. Zero duplicate exact URLs in this batch. Broken links not systematically tested. Two external repositories referenced; no code imported. No academic papers indexed. The 200-resource Deep Research report is not available in this conversation and has not been imported. All fourteen mixing topics need deeper individual source research. Other categories remain incomplete.

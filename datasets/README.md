@@ -1,3 +1,5 @@
 # datasets
 
-See [master sources](../sources/master_sources.json) and [coverage](../sources/resource_coverage.md). This category is an expandable index; an index alone does not imply completed research.
+Recovered source index (see catalog for verification limitations):
+
+- [AE-030: MUSDB18](https://sigsep.github.io/datasets/musdb.html) — 150 songs with four source categories; review constituent licenses.

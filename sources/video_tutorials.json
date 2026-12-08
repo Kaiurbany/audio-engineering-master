@@ -1,0 +1,40 @@
+[
+  {
+    "id": "AE-007",
+    "category": "professional-engineers",
+    "title": "Mix With The Masters videos",
+    "author": "Various",
+    "organization": "Mix With The Masters",
+    "url": "https://mixwiththemasters.com/videos",
+    "resource_type": "Video catalog",
+    "access": "Mixed",
+    "skill_level": "All",
+    "subtopics": "Engineer workflows; production",
+    "summary": "Compare documented engineering approaches.",
+    "practical_value": "Compare documented engineering approaches.",
+    "credibility": "Official provider or publisher; content not exhaustively reviewed",
+    "publication_date": "Not checked",
+    "date_verified": "2026-12-07",
+    "verification": "Prior web search result retrieved; full content and availability not independently audited",
+    "license": "Not checked; link and original notes only"
+  },
+  {
+    "id": "AE-008",
+    "category": "professional-engineers",
+    "title": "Dave Pensado video catalog",
+    "author": "Dave Pensado and collaborators",
+    "organization": "Mix With The Masters",
+    "url": "https://mixwiththemasters.com/masters/dave-pensado",
+    "resource_type": "Video catalog",
+    "access": "Mixed",
+    "skill_level": "Advanced",
+    "subtopics": "Mixing; pop production",
+    "summary": "Professional workflow demonstrations.",
+    "practical_value": "Professional workflow demonstrations.",
+    "credibility": "Official provider or publisher; content not exhaustively reviewed",
+    "publication_date": "Not checked",
+    "date_verified": "2026-12-07",
+    "verification": "Prior web search result retrieved; full content and availability not independently audited",
+    "license": "Not checked; link and original notes only"
+  }
+]
